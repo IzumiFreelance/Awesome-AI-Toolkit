@@ -23,6 +23,10 @@
 <li><a href="https://scikit-learn.org/">Scikit-Learn</a></li>
 <li><a href="https://www.spacy.io/">SpaCy</a></li>
 </ul>
+<h2>AI Productivity Tools</h2>
+<ul>
+<li><a href="https://mindmapai.app/ai-mindmap-maker">MindMap AI</a></li>
+</ul>
 </div>
 <div>
 <h2>Contributing</h2>
